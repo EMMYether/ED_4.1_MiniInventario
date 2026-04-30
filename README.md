@@ -2,6 +2,9 @@
 
 Aplicación de consola en Java para practicar Git y GitHub.
 
+## Nota desde IntelliJ para Git
+Añadiendo cambios en README para opcion B desde IntelliJ
+
 ## Requisitos - Java - IntelliJ IDEA - Git
 
 ## Ejecución
@@ -15,5 +18,3 @@ Abrir el proyecto en IntelliJ IDEA y ejecutar la clase Main.
 
 Mejora del README
 
-## Nota de verificación 
-Este cambio se ha realizado desde una copia clonada del repositorio.
