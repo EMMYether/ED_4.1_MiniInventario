@@ -2,6 +2,9 @@
 
 Aplicación de consola en Java para practicar Git y GitHub.
 
+## Nota desde GitHub para IntelliJ
+Añadiendo cambios en forma rapida al README
+
 ## Nota desde IntelliJ para Git
 Añadiendo cambios en README para opcion B desde IntelliJ
 
