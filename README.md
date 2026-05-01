@@ -2,15 +2,6 @@
 
 Aplicación de consola en Java para practicar Git y GitHub.
 
-## Nota desde CLON 
-Un cambio mas
-
-## Nota desde GitHub para IntelliJ
-Añadiendo cambios en forma rapida al README
-
-## Nota desde IntelliJ para Git
-Añadiendo cambios en README para opcion B desde IntelliJ
-
 ## Requisitos - Java - IntelliJ IDEA - Git
 
 ## Ejecución
@@ -22,5 +13,8 @@ Abrir el proyecto en IntelliJ IDEA y ejecutar la clase Main.
 - `.gitignore`: exclusiones de archivos no necesarios. 
 - `README.md`: documentación básica del proyecto
 
-Mejora del README
-
+## Uso del programa
+1. Ejecuta el programa desde IntelliJ.
+2. Selecciona una opción del menú.
+3. Puedes añadir productos y listarlos por pantalla.
+4. El proyecto está pensado para practicar estructuras básicas y control de versiones.
